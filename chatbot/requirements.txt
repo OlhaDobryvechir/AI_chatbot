@@ -1,0 +1,5 @@
+flask>=3.0
+huggingface_hub>=0.24
+# Prebuilt CPU wheels:
+#   pip install "llama-cpp-python==0.3.2" --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python==0.3.2  # newer prebuilt wheels crash (0xC000001D) on CPUs without AVX-512
